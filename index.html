@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Für meinen Opa ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle, #28533d, #102d21, #071b13);
+    font-family: Georgia, serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff5df;
+    overflow: hidden;
+    text-align: center;
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 650px;
+    padding: 40px 30px;
+    background: rgba(255,255,255,0.08);
+    border: 2px solid #c9a65a;
+    border-radius: 12px;
+    box-shadow: 0 0 40px rgba(0,0,0,0.4);
+    animation: appear 2s ease;
+}
+
+h1 {
+    font-size: 38px;
+    color: #e8c879;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #f0d99c;
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.decoration {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.signature {
+    color: #e8c879;
+    font-size: 21px;
+    font-style: italic;
+    margin-top: 25px;
+}
+
+.snow {
+    position: fixed;
+    top: -20px;
+    color: white;
+    pointer-events: none;
+    animation: fall linear infinite;
+    z-index: 1;
+}
+
+.light {
+    position: fixed;
+    width: 7px;
+    height: 7px;
+    background: #ffe5a0;
+    border-radius: 50%;
+    box-shadow: 0 0 15px 5px #f4c75e;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+@keyframes glow {
+    from { opacity: 0.3; }
+    to { opacity: 1; }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="decoration">🎄 ✨ 🎄</div>
+
+    <h1>Für meinen Opa</h1>
+
+    <h2>Ein paar Worte von Herzen ❤️</h2>
+
+    <p>
+        Lieber Opa,
+    </p>
+
+    <p>
+        zu Weihnachten möchte ich dir einfach einmal
+        sagen, wie froh ich bin, dich zu haben.
+        Es ist schön, dich in meinem Leben zu haben
+        und gemeinsame Erinnerungen mit dir zu sammeln.
+    </p>
+
+    <p>
+        Danke für die schönen Momente, deine Zeit
+        und alles, was du für mich tust.
+        Ich hoffe, dass wir noch viele weitere
+        schöne Erinnerungen zusammen erleben.
+    </p>
+
+    <p>
+        Ich wünsche dir von ganzem Herzen
+        ein wunderschönes Weihnachtsfest,
+        Gesundheit, Glück und ganz viel Freude.
+    </p>
+
+    <div class="decoration">❤️</div>
+
+    <div class="signature">
+        Dein Enkelkind
+    </div>
+
+    <p style="color:#e8c879; margin-top:20px;">
+        Frohe Weihnachten! 🎅
+    </p>
+
+</div>
+
+<script>
+for (let i = 0; i < 75; i++) {
+    const snow = document.createElement("div");
+    snow.className = "snow";
+    snow.innerHTML = "❄";
+    snow.style.left = Math.random() * 100 + "vw";
+    snow.style.fontSize = (10 + Math.random() * 17) + "px";
+    snow.style.animationDuration = (5 + Math.random() * 9) + "s";
+    snow.style.animationDelay = Math.random() * 8 + "s";
+    document.body.appendChild(snow);
+}
+
+for (let i = 0; i < 20; i++) {
+    const light = document.createElement("div");
+    light.className = "light";
+    light.style.left = Math.random() * 100 + "vw";
+    light.style.top = Math.random() * 100 + "vh";
+    light.style.animationDelay = Math.random() * 3 + "s";
+    document.body.appendChild(light);
+}
+</script>
+
+</body>
+</html>
